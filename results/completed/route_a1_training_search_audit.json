@@ -1,0 +1,30 @@
+{
+  "windows": {
+    "all_training": {
+      "updates": 1005,
+      "trajectories": 321600,
+      "search_distribution": {
+        "0": 14137,
+        "1": 304951,
+        "2": 2512
+      },
+      "searched_trajectories": 307463,
+      "search_rate": 0.9560416666666667,
+      "placeholder_or_empty_queries": 1917,
+      "query_count": 309975
+    },
+    "last100_updates": {
+      "updates": 100,
+      "trajectories": 32000,
+      "search_distribution": {
+        "1": 31971,
+        "0": 29
+      },
+      "searched_trajectories": 31971,
+      "search_rate": 0.99909375,
+      "placeholder_or_empty_queries": 0,
+      "query_count": 31971
+    }
+  },
+  "note": "Training rollouts only; at least one actual HTTP call. Not held-out quality or evidence recall."
+}

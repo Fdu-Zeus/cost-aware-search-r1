@@ -1,0 +1,603 @@
+{
+  "status": "done",
+  "rows_per_run": 480,
+  "evaluations": [
+    {
+      "checkpoint_step": 335,
+      "budget": 0,
+      "correct_count": 57,
+      "answer_em": 0.11875,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 64.39035388827324,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 335,
+      "budget": 1,
+      "correct_count": 57,
+      "answer_em": 0.11875,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0020833333333334,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 53.280744560062885,
+      "generation_invocations": 16,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 335,
+      "budget": 2,
+      "correct_count": 57,
+      "answer_em": 0.11875,
+      "avg_search_calls": 0.0020833333333333333,
+      "avg_turns": 1.0041666666666667,
+      "zero_search_rate": 0.9979166666666667,
+      "one_search_rate": 0.0020833333333333333,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 479,
+        "1": 1
+      },
+      "rows": 480,
+      "elapsed_seconds": 56.30776169896126,
+      "generation_invocations": 17,
+      "retrieval": {
+        "recorded_executed_query_count": 1,
+        "searched_trajectory_count": 1,
+        "full_top3_answer_string_coverage_count": 1,
+        "visible_answer_string_coverage_count": 1,
+        "full_top3_answer_string_coverage_rate_search": 1.0,
+        "visible_answer_string_coverage_rate_search": 1.0,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 335,
+      "budget": 4,
+      "correct_count": 57,
+      "answer_em": 0.11875,
+      "avg_search_calls": 0.004166666666666667,
+      "avg_turns": 1.0083333333333333,
+      "zero_search_rate": 0.9979166666666667,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0020833333333333333,
+      "search_distribution": {
+        "0": 479,
+        "2": 1
+      },
+      "rows": 480,
+      "elapsed_seconds": 72.8795894049108,
+      "generation_invocations": 19,
+      "retrieval": {
+        "recorded_executed_query_count": 2,
+        "searched_trajectory_count": 1,
+        "full_top3_answer_string_coverage_count": 1,
+        "visible_answer_string_coverage_count": 1,
+        "full_top3_answer_string_coverage_rate_search": 1.0,
+        "visible_answer_string_coverage_rate_search": 1.0,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 670,
+      "budget": 0,
+      "correct_count": 65,
+      "answer_em": 0.13541666666666666,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 70.47046018391848,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 670,
+      "budget": 1,
+      "correct_count": 65,
+      "answer_em": 0.13541666666666666,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0020833333333334,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 71.45030719041824,
+      "generation_invocations": 16,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 670,
+      "budget": 2,
+      "correct_count": 65,
+      "answer_em": 0.13541666666666666,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0041666666666667,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 76.55481650307775,
+      "generation_invocations": 17,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 670,
+      "budget": 4,
+      "correct_count": 65,
+      "answer_em": 0.13541666666666666,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0083333333333333,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 93.25576753541827,
+      "generation_invocations": 19,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 1005,
+      "budget": 0,
+      "correct_count": 72,
+      "answer_em": 0.15,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 73.07722223177552,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 1005,
+      "budget": 1,
+      "correct_count": 72,
+      "answer_em": 0.15,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 55.69850163906813,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 1005,
+      "budget": 2,
+      "correct_count": 72,
+      "answer_em": 0.15,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 54.606062579900026,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "checkpoint_step": 1005,
+      "budget": 4,
+      "correct_count": 72,
+      "answer_em": 0.15,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 59.53746874630451,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    }
+  ],
+  "step670_vs1005": [
+    {
+      "first": [
+        670,
+        0
+      ],
+      "second": [
+        1005,
+        0
+      ],
+      "first_only_correct": 5,
+      "second_only_correct": 12,
+      "correct_count_difference_first_minus_second": -7,
+      "em_difference_first_minus_second": -0.014583333333333334,
+      "exact_paired_discordance_two_sided_p": 0.143463134765625,
+      "response_text_disagreements": 210,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        670,
+        1
+      ],
+      "second": [
+        1005,
+        1
+      ],
+      "first_only_correct": 5,
+      "second_only_correct": 12,
+      "correct_count_difference_first_minus_second": -7,
+      "em_difference_first_minus_second": -0.014583333333333334,
+      "exact_paired_discordance_two_sided_p": 0.143463134765625,
+      "response_text_disagreements": 210,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        670,
+        2
+      ],
+      "second": [
+        1005,
+        2
+      ],
+      "first_only_correct": 5,
+      "second_only_correct": 12,
+      "correct_count_difference_first_minus_second": -7,
+      "em_difference_first_minus_second": -0.014583333333333334,
+      "exact_paired_discordance_two_sided_p": 0.143463134765625,
+      "response_text_disagreements": 210,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        670,
+        4
+      ],
+      "second": [
+        1005,
+        4
+      ],
+      "first_only_correct": 5,
+      "second_only_correct": 12,
+      "correct_count_difference_first_minus_second": -7,
+      "em_difference_first_minus_second": -0.014583333333333334,
+      "exact_paired_discordance_two_sided_p": 0.143463134765625,
+      "response_text_disagreements": 210,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    }
+  ],
+  "budget0_vs_positive": [
+    {
+      "first": [
+        335,
+        1
+      ],
+      "second": [
+        335,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 1,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        335,
+        2
+      ],
+      "second": [
+        335,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 1,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        335,
+        4
+      ],
+      "second": [
+        335,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 1,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        670,
+        1
+      ],
+      "second": [
+        670,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 1,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        670,
+        2
+      ],
+      "second": [
+        670,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 1,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        670,
+        4
+      ],
+      "second": [
+        670,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 1,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        1005,
+        1
+      ],
+      "second": [
+        1005,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 0,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        1005,
+        2
+      ],
+      "second": [
+        1005,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 0,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        1005,
+        4
+      ],
+      "second": [
+        1005,
+        0
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 0,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    }
+  ],
+  "budget1_vs2": [
+    {
+      "first": [
+        335,
+        1
+      ],
+      "second": [
+        335,
+        2
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 1,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        670,
+        1
+      ],
+      "second": [
+        670,
+        2
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 1,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    },
+    {
+      "first": [
+        1005,
+        1
+      ],
+      "second": [
+        1005,
+        2
+      ],
+      "first_only_correct": 0,
+      "second_only_correct": 0,
+      "correct_count_difference_first_minus_second": 0,
+      "em_difference_first_minus_second": 0.0,
+      "exact_paired_discordance_two_sided_p": 1,
+      "response_text_disagreements": 0,
+      "interpretation": "Descriptive fixed-sample difference and exact paired discordance test; not proof of general superiority or a causal search effect."
+    }
+  ],
+  "protocol_limitations": [
+    "Budget is implemented by max_turns: changing it also changes invalid-action retry opportunities. Differences can persist with zero actual search calls.",
+    "Greedy temperature0/n1 and seed42 are enforced at every inference call. This is deterministic decoding, not a guarantee of bitwise equality across different GPU kernels/batch shapes.",
+    "Historical Phase I/E3 original results are retained. Their sampling protocol is not silently relabeled deterministic."
+  ]
+}

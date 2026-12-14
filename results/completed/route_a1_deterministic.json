@@ -1,0 +1,151 @@
+{
+  "status": "training_done_evaluation_partially_complete",
+  "evaluations": [
+    {
+      "phase": "a1",
+      "step": 1005,
+      "budget": 0,
+      "correct_count": 0,
+      "answer_em": 0.0,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 198.9819461554289,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "a1",
+      "step": 1005,
+      "budget": 1,
+      "correct_count": 215,
+      "answer_em": 0.4479166666666667,
+      "avg_search_calls": 0.9979166666666667,
+      "avg_turns": 2.0,
+      "zero_search_rate": 0.0020833333333333333,
+      "one_search_rate": 0.9979166666666667,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "1": 479,
+        "0": 1
+      },
+      "rows": 480,
+      "elapsed_seconds": 285.7635061107576,
+      "generation_invocations": 30,
+      "retrieval": {
+        "recorded_executed_query_count": 479,
+        "searched_trajectory_count": 479,
+        "full_top3_answer_string_coverage_count": 325,
+        "visible_answer_string_coverage_count": 325,
+        "full_top3_answer_string_coverage_rate_search": 0.6784968684759917,
+        "visible_answer_string_coverage_rate_search": 0.6784968684759917,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "a1",
+      "step": 1005,
+      "budget": 2,
+      "correct_count": 215,
+      "answer_em": 0.4479166666666667,
+      "avg_search_calls": 1.0,
+      "avg_turns": 2.004166666666667,
+      "zero_search_rate": 0.0,
+      "one_search_rate": 1.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "1": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 248.77199487388134,
+      "generation_invocations": 32,
+      "retrieval": {
+        "recorded_executed_query_count": 480,
+        "searched_trajectory_count": 480,
+        "full_top3_answer_string_coverage_count": 326,
+        "visible_answer_string_coverage_count": 326,
+        "full_top3_answer_string_coverage_rate_search": 0.6791666666666667,
+        "visible_answer_string_coverage_rate_search": 0.6791666666666667,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "a1",
+      "step": 335,
+      "budget": 2,
+      "correct_count": 189,
+      "answer_em": 0.39375,
+      "avg_search_calls": 1.0,
+      "avg_turns": 2.0166666666666666,
+      "zero_search_rate": 0.0,
+      "one_search_rate": 1.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "1": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 296.05896643549204,
+      "generation_invocations": 37,
+      "retrieval": {
+        "recorded_executed_query_count": 480,
+        "searched_trajectory_count": 480,
+        "full_top3_answer_string_coverage_count": 310,
+        "visible_answer_string_coverage_count": 310,
+        "full_top3_answer_string_coverage_rate_search": 0.6458333333333334,
+        "visible_answer_string_coverage_rate_search": 0.6458333333333334,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "a1",
+      "step": 670,
+      "budget": 2,
+      "correct_count": 207,
+      "answer_em": 0.43125,
+      "avg_search_calls": 1.0,
+      "avg_turns": 3.0,
+      "zero_search_rate": 0.0,
+      "one_search_rate": 1.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "1": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 197.7941315881908,
+      "generation_invocations": 45,
+      "retrieval": {
+        "recorded_executed_query_count": 480,
+        "searched_trajectory_count": 480,
+        "full_top3_answer_string_coverage_count": 310,
+        "visible_answer_string_coverage_count": 310,
+        "full_top3_answer_string_coverage_rate_search": 0.6458333333333334,
+        "visible_answer_string_coverage_rate_search": 0.6458333333333334,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    }
+  ],
+  "failed_evaluations": [
+    {
+      "step": 1005,
+      "budget": 4,
+      "partial_rows": 256,
+      "final_metric_available": false,
+      "failure": "empty token IDs cast to float"
+    }
+  ],
+  "note": "No score for budget 4. CPU regression coverage was added after the failed run."
+}

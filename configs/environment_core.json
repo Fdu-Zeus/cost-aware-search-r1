@@ -1,0 +1,15 @@
+{
+  "torch": "2.4.0",
+  "torchvision": "0.19.0",
+  "vllm": "0.6.3",
+  "verl": "0.1",
+  "transformers": "4.46.3",
+  "datasets": "3.6.0",
+  "ray": "2.42.1",
+  "tensordict": "0.5.0",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "pyarrow": "25.0.1",
+  "fastapi": "0.115.12",
+  "faiss-cpu": "1.9.0.post1"
+}

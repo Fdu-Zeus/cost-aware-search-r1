@@ -1,0 +1,72 @@
+{
+  "phase_i": {
+    "model": "Qwen2.5-1.5B-Instruct",
+    "updates": 200,
+    "cost_lambda": 0.02,
+    "reward": "Answer EM - lambda * executed search calls",
+    "training_response_tokens": 256,
+    "retriever": "BM25 top3"
+  },
+  "e3": {
+    "model": "Qwen2.5-1.5B Base",
+    "updates": 1005,
+    "batch": 6,
+    "n_agent": 5,
+    "reward": "Answer EM",
+    "cost_lambda": 0,
+    "retriever": "BM25 top3"
+  },
+  "route_a1": {
+    "model": "Qwen2.5-3B Base",
+    "model_revision": "3aab1f1954e9cc14eb9509a215f9e5ca08227a9b",
+    "full_parameter": true,
+    "fsdp": "FULL_SHARD",
+    "gpu_count": 8,
+    "batch": 64,
+    "n_agent": 5,
+    "trajectories_per_update": 320,
+    "actual_updates": 1005,
+    "trainer_total_training_steps": 1006,
+    "micro_batch_per_gpu": 2,
+    "lr": 1e-06,
+    "warmup_ratio": 0.285,
+    "kl_coefficient": 0.001,
+    "seed": 42,
+    "response_tokens": 500,
+    "prompt_tokens": 4096,
+    "start_tokens": 2048,
+    "observation_tokens": 512,
+    "max_search_calls": 2,
+    "retriever": "E5-HNSW64 CPU top3",
+    "e5_revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+    "reward": "Answer EM",
+    "cost_lambda": 0,
+    "vllm_memory_fraction": 0.45,
+    "tensor_parallel": 1,
+    "offload": [
+      "parameter",
+      "gradient",
+      "optimizer",
+      "reference"
+    ],
+    "checkpoint_updates": [
+      335,
+      670,
+      1005
+    ]
+  },
+  "evaluation": {
+    "rows": 480,
+    "budgets": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "do_sample": false,
+    "temperature": 0,
+    "n": 1,
+    "response_tokens": 500,
+    "seed": 42
+  }
+}

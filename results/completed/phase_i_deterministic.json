@@ -1,0 +1,229 @@
+{
+  "status": "done",
+  "rows_per_evaluation": 480,
+  "same_historical_source_ids": true,
+  "decoding": "greedy temperature0 n1 response500",
+  "evaluation_context": "2048/start512/observation256; harmonized with new E3 deterministic protocol",
+  "historical_training_response_limit": 256,
+  "note": "Reevaluation only. Original sampled results and checkpoints remain unchanged.",
+  "evaluations": [
+    {
+      "phase": "phase_i_baseline",
+      "step": 200,
+      "budget": 0,
+      "correct_count": 0,
+      "answer_em": 0.0,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 166.01934753730893,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "phase_i_baseline",
+      "step": 200,
+      "budget": 1,
+      "correct_count": 37,
+      "answer_em": 0.07708333333333334,
+      "avg_search_calls": 0.9979166666666667,
+      "avg_turns": 2.0,
+      "zero_search_rate": 0.0020833333333333333,
+      "one_search_rate": 0.9979166666666667,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "1": 479,
+        "0": 1
+      },
+      "rows": 480,
+      "elapsed_seconds": 339.88151086494327,
+      "generation_invocations": 30,
+      "retrieval": {
+        "recorded_executed_query_count": 479,
+        "searched_trajectory_count": 479,
+        "full_top3_answer_string_coverage_count": 192,
+        "visible_answer_string_coverage_count": 152,
+        "full_top3_answer_string_coverage_rate_search": 0.40083507306889354,
+        "visible_answer_string_coverage_rate_search": 0.3173277661795407,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "phase_i_baseline",
+      "step": 200,
+      "budget": 2,
+      "correct_count": 83,
+      "answer_em": 0.17291666666666666,
+      "avg_search_calls": 1.0,
+      "avg_turns": 2.6375,
+      "zero_search_rate": 0.0,
+      "one_search_rate": 1.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "1": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 356.1854564398527,
+      "generation_invocations": 45,
+      "retrieval": {
+        "recorded_executed_query_count": 480,
+        "searched_trajectory_count": 480,
+        "full_top3_answer_string_coverage_count": 192,
+        "visible_answer_string_coverage_count": 152,
+        "full_top3_answer_string_coverage_rate_search": 0.4,
+        "visible_answer_string_coverage_rate_search": 0.31666666666666665,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "phase_i_baseline",
+      "step": 200,
+      "budget": 4,
+      "correct_count": 83,
+      "answer_em": 0.17291666666666666,
+      "avg_search_calls": 1.0208333333333333,
+      "avg_turns": 2.68125,
+      "zero_search_rate": 0.0,
+      "one_search_rate": 0.9791666666666666,
+      "two_or_more_search_rate": 0.020833333333333332,
+      "search_distribution": {
+        "1": 470,
+        "2": 10
+      },
+      "rows": 480,
+      "elapsed_seconds": 398.13538310676813,
+      "generation_invocations": 56,
+      "retrieval": {
+        "recorded_executed_query_count": 490,
+        "searched_trajectory_count": 480,
+        "full_top3_answer_string_coverage_count": 193,
+        "visible_answer_string_coverage_count": 153,
+        "full_top3_answer_string_coverage_rate_search": 0.40208333333333335,
+        "visible_answer_string_coverage_rate_search": 0.31875,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "phase_i_cost",
+      "step": 200,
+      "budget": 0,
+      "correct_count": 65,
+      "answer_em": 0.13541666666666666,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 146.0984563343227,
+      "generation_invocations": 15,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "phase_i_cost",
+      "step": 200,
+      "budget": 1,
+      "correct_count": 66,
+      "answer_em": 0.1375,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0270833333333333,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 132.15310237556696,
+      "generation_invocations": 25,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "phase_i_cost",
+      "step": 200,
+      "budget": 2,
+      "correct_count": 66,
+      "answer_em": 0.1375,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0291666666666666,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 134.80077600851655,
+      "generation_invocations": 26,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    },
+    {
+      "phase": "phase_i_cost",
+      "step": 200,
+      "budget": 4,
+      "correct_count": 66,
+      "answer_em": 0.1375,
+      "avg_search_calls": 0.0,
+      "avg_turns": 1.0333333333333334,
+      "zero_search_rate": 1.0,
+      "one_search_rate": 0.0,
+      "two_or_more_search_rate": 0.0,
+      "search_distribution": {
+        "0": 480
+      },
+      "rows": 480,
+      "elapsed_seconds": 136.46187488362193,
+      "generation_invocations": 28,
+      "retrieval": {
+        "recorded_executed_query_count": 0,
+        "searched_trajectory_count": 0,
+        "full_top3_answer_string_coverage_count": 0,
+        "visible_answer_string_coverage_count": 0,
+        "full_top3_answer_string_coverage_rate_search": null,
+        "visible_answer_string_coverage_rate_search": null,
+        "metric_definition": "Accepted-answer string coverage, not verified supporting evidence; no-search denominator reported as null."
+      }
+    }
+  ]
+}

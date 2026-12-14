@@ -1,0 +1,62 @@
+{
+  "evaluations": [
+    {
+      "log_step": 0,
+      "actual_training_update": 0,
+      "correct_count": 63,
+      "answer_em": 0.13125,
+      "rows": 480,
+      "search_distribution": {
+        "1": 284,
+        "0": 195,
+        "2": 1
+      },
+      "source_ids_match_first_batch": true
+    },
+    {
+      "log_step": 335,
+      "actual_training_update": 335,
+      "correct_count": 191,
+      "answer_em": 0.39791666666666664,
+      "rows": 480,
+      "search_distribution": {
+        "1": 480
+      },
+      "source_ids_match_first_batch": true
+    },
+    {
+      "log_step": 670,
+      "actual_training_update": 670,
+      "correct_count": 204,
+      "answer_em": 0.425,
+      "rows": 480,
+      "search_distribution": {
+        "1": 480
+      },
+      "source_ids_match_first_batch": true
+    },
+    {
+      "log_step": 1005,
+      "actual_training_update": 1005,
+      "correct_count": 215,
+      "answer_em": 0.4479166666666667,
+      "rows": 480,
+      "search_distribution": {
+        "1": 480
+      },
+      "source_ids_match_first_batch": true
+    },
+    {
+      "log_step": 1006,
+      "actual_training_update": 1005,
+      "correct_count": 215,
+      "answer_em": 0.4479166666666667,
+      "rows": 480,
+      "search_distribution": {
+        "1": 480
+      },
+      "source_ids_match_first_batch": true
+    }
+  ],
+  "note": "Native8GPU greedy validation. Log1006 repeats exit validation at update1005; it is not an optimizer update."
+}
